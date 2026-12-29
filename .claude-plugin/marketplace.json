@@ -1,0 +1,16 @@
+{
+  "name": "video-marketing-skills",
+  "description": "Short-form video marketing: hooks, scripts, storyboards, subtitles, captions, thumbnails and posting plans for Reels, TikTok and YouTube Shorts. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "video-marketing-skills",
+      "source": "./",
+      "description": "Short-form video marketing: hooks, scripts, storyboards, subtitles, captions, thumbnails and posting plans for Reels, TikTok and YouTube Shorts. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "video-marketing-skills",
+  "title": "Video Marketing Skills",
+  "headline": "short-form video marketing: hooks, scripts, storyboards, subtitles, captions, thumbnails and posting plans for Reels, TikTok and YouTube Shorts",
+  "description": "Video marketing agent skills for Reels, TikTok and YouTube Shorts",
+  "intro": "Video Marketing Skills is a free, open-source collection of 17 agent skills for short-form video marketing on Reels, TikTok and YouTube Shorts: video hooks, short video scripts, storyboards and shot lists, SRT subtitles, post captions and hashtags, thumbnails, titles, editing plans, posting schedules and retention analysis. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one video task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For small business owners, marketers and creators who film on a phone and post short videos, and for anyone who wants an agent that plans and checks the work instead of guessing. You get skills that write hooks and timed scripts, turn a script into a shot list, build subtitle files that pass a reading speed check, write post text with honest disclosures, plan thumbnails that read at small sizes, size a posting plan to the time you really have, read retention graphs, cut long recordings into clips, and check music, footage and people's consent before anything goes out. The skills never post, schedule, send or spend money without your OK.",
+  "accent": "#5a1e3c",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "video-marketing",
+    "short-form-video",
+    "video-script",
+    "video-hooks",
+    "storyboard",
+    "subtitles",
+    "srt",
+    "youtube-shorts",
+    "instagram-reels",
+    "tiktok-marketing",
+    "youtube-seo",
+    "youtube-thumbnails",
+    "content-calendar",
+    "social-media-marketing",
+    "ugc-ads"
+  ],
+  "tryFirst": [
+    {
+      "problem": "People swipe away from my videos in the first second.",
+      "skill": "video-hook-writer"
+    },
+    {
+      "problem": "I have an idea for a reel but I don't know what to say or show.",
+      "skill": "short-video-script-writer"
+    },
+    {
+      "problem": "My auto captions are full of mistakes and too fast to read.",
+      "skill": "subtitle-file-builder"
+    },
+    {
+      "problem": "I keep missing posting days and don't know how often to post.",
+      "skill": "posting-schedule-planner"
+    },
+    {
+      "problem": "My video gets views but people stop watching halfway.",
+      "skill": "retention-graph-review"
+    },
+    {
+      "problem": "Can I use this song or film my customers in a video for my business?",
+      "skill": "video-rights-check"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long should a short marketing video be?",
+      "a": "As long as its one point needs and no longer. A quick tip may fit in 15 seconds and a before and after with steps may need a minute; time the speaker's real pace and cut ideas, not words, until the script fits."
+    },
+    {
+      "q": "How do you write a good hook for a Reel or TikTok?",
+      "a": "Make the first frame, the first spoken line and the on-screen text point at one specific promise, with no logo or greeting first. Then check that the video really delivers that promise, because a hook that overpromises wins the stop and loses the viewer seconds later."
+    },
+    {
+      "q": "What is the best time to post on Instagram Reels or TikTok?",
+      "a": "There is no single best time for every account. Check when your own followers are active in your analytics, rotate two or three slots over several weeks, and compare results by slot; the video itself usually matters more than the minute it was posted."
+    },
+    {
+      "q": "What is a good audience retention rate on YouTube?",
+      "a": "There is no fixed good number, because retention depends on length, topic and where viewers came from. Compare a video with your own recent videos of similar length and type, and look at where the curve drops rather than at one average."
+    },
+    {
+      "q": "Can I use popular songs in videos for my business?",
+      "a": "Usually not without a licence, and a short clip or a credit to the artist is not a licence. Some platforms offer music cleared for business accounts, but terms differ by platform, account type and country, so check the current terms and keep a record of every licence."
+    },
+    {
+      "q": "What is the difference between SRT and VTT subtitle files?",
+      "a": "Both are plain text caption files with numbered or listed cues and start and end times. SRT uses a comma before the milliseconds and is the most widely accepted; WebVTT starts with a WEBVTT header, uses a full stop before the milliseconds and supports some styling and positioning on the web."
+    }
+  ]
+}

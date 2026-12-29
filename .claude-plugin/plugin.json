@@ -1,0 +1,22 @@
+{
+  "name": "video-marketing-skills",
+  "version": "1.0.0",
+  "description": "Short-form video marketing: hooks, scripts, storyboards, subtitles, captions, thumbnails and posting plans for Reels, TikTok and YouTube Shorts. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/video-marketing-skills/",
+  "repository": "https://github.com/asimcreative/video-marketing-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "video-marketing",
+    "short-form-video",
+    "video-script"
+  ]
+}
