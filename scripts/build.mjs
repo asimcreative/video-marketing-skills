@@ -40,7 +40,7 @@ const faq = [...repo.faq, ...generalFaq];
 
 // Plugin files: the repository is both a marketplace and its single plugin.
 const pluginDescription = `${repo.headline[0].toUpperCase()}${repo.headline.slice(1)}. ${n} skills.`;
-write('.claude-plugin/plugin.json', json({ name: repo.name, version, description: pluginDescription, author, homepage: site, repository: gh, license: 'MIT', keywords: repo.topics.slice(0, 8) }));
+write('.claude-plugin/plugin.json', json({ name: repo.name, description: pluginDescription, author, homepage: site, repository: gh, license: 'MIT', keywords: repo.topics.slice(0, 8) }));
 write('.claude-plugin/marketplace.json', json({ name: repo.name, description: pluginDescription, owner: author, plugins: [{ name: repo.name, source: './', description: pluginDescription, category: repo.category ?? 'productivity' }] }));
 
 // README
