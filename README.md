@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/video-marketing-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 ## Install
 
 Choose skills from a list, for any supported agent (needs Node.js 22 or newer):
