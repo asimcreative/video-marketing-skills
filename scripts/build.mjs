@@ -13,7 +13,7 @@ const gh = `https://github.com/${owner}/${repo.name}`;
 const site = `https://${owner}.github.io/${repo.name}/`;
 const skills = listSkills().filter((s) => existsSync(s.file)).map((s) => {
   const { meta, title, body } = readSkill(s.file);
-  return { name: s.name, title: title ?? s.name, description: meta.description, summary: firstSentence(meta.description), body };
+  return { name: s.name, title: title ?? s.name, description: meta.description, summary: firstSentence(meta.description), body, raw: readFileSync(s.file, 'utf8') };
 });
 const n = skills.length;
 const stale = [];
@@ -52,6 +52,8 @@ const readme = `# ${repo.title}: ${n} agent skills for ${repo.headline}
 [![CI](${gh}/actions/workflows/ci.yml/badge.svg)](${gh}/actions/workflows/ci.yml) [![Skills: ${n}](https://img.shields.io/badge/skills-${n}-0c6b4e.svg)](#all-${n}-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **[Browse and search the skills on the website](${site})**
+
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
 
 ${notice}## Install
 
@@ -192,6 +194,7 @@ header.hero p{margin:0;font-size:18px;opacity:.95}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{display:inline-block;padding:10px 18px;border-radius:8px;background:#fff;color:var(--accent)!important;font-weight:600;text-decoration:none}
 .btn.ghost{background:transparent;color:#fff!important;border:1px solid rgba(255,255,255,.7)}
+button.btn{font-family:inherit;font-size:inherit;border:0;cursor:pointer}
 code{font:14px ui-monospace,SFMono-Regular,Consolas,monospace;background:#eef1f3;padding:2px 6px;border-radius:5px}
 pre{background:#17202a;color:#e8eef2;padding:14px 16px;border-radius:8px;overflow:auto}
 pre code{background:none;color:inherit;padding:0}
@@ -297,7 +300,7 @@ for (const s of skills) {
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">${esc(repo.title)}</a> / ${esc(s.title)}</nav>
 <h1>${esc(s.title)}</h1>
 <p>${esc(s.description)}</p>
-<div class="actions"><a class="btn" href="${gh}/blob/main/skills/${s.name}/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All ${n} skills</a></div>
+<div class="actions"><button class="btn" type="button" id="copy-skill" aria-live="polite">Copy SKILL.md</button><a class="btn ghost" href="${gh}/blob/main/skills/${s.name}/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All ${n} skills</a></div>
 </div></header>
 <main class="wrap">
 ${repo.notice ? `<p class="note" style="margin-top:24px"><strong>Note:</strong> ${esc(repo.notice)}</p>\n` : ''}<div class="layout">
@@ -311,6 +314,12 @@ ${headings.length ? `<div class="box"><h2>On this page</h2><ul>${headings.map((h
 </div>
 </main>
 ${footer}
+<script type="application/json" id="skill-md">${JSON.stringify(s.raw).replace(/</g, '\\u003c')}</script>
+<script>
+const b=document.getElementById('copy-skill'),md=JSON.parse(document.getElementById('skill-md').textContent);
+const done=(t)=>{b.textContent=t;setTimeout(()=>{b.textContent='Copy SKILL.md';},2000);};
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(md);done('Copied');}catch{const a=document.createElement('textarea');a.value=md;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();done(ok?'Copied':'Copy failed');}});
+</script>
 </body>
 </html>
 `);
